@@ -67,6 +67,14 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define CANLED2_Pin GPIO_PIN_0
+#define CANLED2_GPIO_Port GPIOC
+#define CANLED_Pin GPIO_PIN_11
+#define CANLED_GPIO_Port GPIOB
+#define DebugLED_Pin GPIO_PIN_4
+#define DebugLED_GPIO_Port GPIOB
+#define ErrorLED_Pin GPIO_PIN_5
+#define ErrorLED_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
